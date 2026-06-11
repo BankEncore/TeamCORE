@@ -71,4 +71,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "caxlsx", "~> 4.4"
+gem "caxlsx", "~> 4.5"
